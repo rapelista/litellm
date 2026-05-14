@@ -1,0 +1,6 @@
+# Environment variables
+.env
+
+# Google Cloud Credentials (VERY IMPORTANT TO IGNORE)
+google-auth.json
+google-auth.json.bak*
